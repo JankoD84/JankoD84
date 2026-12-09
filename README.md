@@ -46,7 +46,7 @@ If any of the tools below save you time, [sponsoring](https://github.com/sponsor
 
 ## Support this work
 
-I build and maintain these tools independently, alongside [Dulvarn](https://dulvarn.com), my commercial release-quality SaaS. [GitHub Sponsors](https://github.com/sponsors/JankoD84) funds the time that goes into:
+I build and maintain these tools independently, alongside [Dulvarn](https://www.dulvarn.com), my commercial release-quality SaaS. [GitHub Sponsors](https://github.com/sponsors/JankoD84) funds the time that goes into:
 
 - Independent open-source development (the repos above)
 - QA automation tools and test infrastructure
@@ -106,7 +106,7 @@ All articles grouped by series: [janduris.vercel.app/writing](https://janduris.v
 
 ## Work with me
 
-Flaky tests, CI you can't trust, or a release process nobody wants to own? I take fixed-scope projects — and build [Dulvarn](https://dulvarn.com), a Release Control System / QA intelligence SaaS, for teams who want this built in.
+Flaky tests, CI you can't trust, or a release process nobody wants to own? I take fixed-scope projects — and build [Dulvarn](https://www.dulvarn.com), a Release Control System / QA intelligence SaaS, for teams who want this built in.
 
-**Commercial:** [Dulvarn](https://dulvarn.com) · [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) · [Website](https://janduris.vercel.app)
+**Commercial:** [Dulvarn](https://www.dulvarn.com) · [Upwork](https://www.upwork.com/freelancers/~0198692795e824559b) · [Website](https://janduris.vercel.app)
 **Open source & community:** [GitHub Sponsors](https://github.com/sponsors/JankoD84) · [LinkedIn](https://www.linkedin.com/in/jduris) · [Coder Legion](https://coderlegion.com/user/JankoD84) · [Free checklists and kits](https://payhip.com/dulvarn)
